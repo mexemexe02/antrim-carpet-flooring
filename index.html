@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antrim Carpet And Flooring | Barrie, ON</title>
+  <meta name="description" content="Antrim Carpet And Flooring in Barrie, Ontario. Expert carpet, hardwood, laminate, tile, vinyl, and area rug installation. Call 705-720-0191 for a free quote.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #1a1410;
+      color: #e8ddd0;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    .section-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.6rem;
+      font-weight: 600;
+      color: #f0e3d0;
+      text-align: center;
+      margin-bottom: 1.2rem;
+      letter-spacing: -0.5px;
+    }
+    .section-subtitle {
+      text-align: center;
+      color: #b8a692;
+      font-size: 1.1rem;
+      max-width: 620px;
+      margin: 0 auto 3rem;
+      font-weight: 300;
+    }
+    .section-subtitle i { color: #c9a84c; margin-right: 6px; }
+    .accent { color: #c9a84c; }
+    .btn {
+      display: inline-block;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 14px 34px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: none;
+      letter-spacing: 0.3px;
+    }
+    .btn-primary {
+      background: #c9a84c;
+      color: #1a1410;
+    }
+    .btn-primary:hover {
+      background: #dbb95f;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(201, 168, 76, 0.3);
+    }
+    .btn-outline {
+      background: transparent;
+      color: #f0e3d0;
+      border: 2px solid #c9a84c;
+    }
+    .btn-outline:hover {
+      background: #c9a84c;
+      color: #1a1410;
+    }
+    section { padding: 100px 0; }
+
+    /* ===== PRELOADER ===== */
+    #preloader {
+      position: fixed;
+      inset: 0;
+      background: #1a1410;
+      z-index: 99999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+    #preloader.loaded { opacity: 0; visibility: hidden; pointer-events: none; }
+    .preloader-logo {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2rem;
+      font-weight: 600;
+      color: #c9a84c;
+      letter-spacing: 1px;
+      animation: pulseGlow 1.6s ease-in-out infinite;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { text-shadow: 0 0 8px rgba(201, 168, 76, 0.2); }
+      50% { text-shadow: 0 0 30px rgba(201, 168, 76, 0.6); }
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 9999;
+      background: rgba(26, 20, 16, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(201, 168, 76, 0.12);
+      transition: background 0.3s ease;
+    }
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #f0e3d0;
+    }
+    .nav-brand i {
+      color: #c9a84c;
+      font-size: 1.6rem;
+    }
+    .nav-brand span { font-size: 0.82rem; font-weight: 400; color: #b8a692; display: block; font-family: 'Inter', sans-serif; letter-spacing: 0.5px; margin-top: -2px; }
+    .nav-links { display: flex; gap: 28px; align-items: center; }
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: #c4b8a6;
+      transition: color 0.3s ease;
+      position: relative;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: #c9a84c;
+      transition: width 0.3s ease;
+    }
+    .nav-links a:hover { color: #f0e3d0; }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-phone {
+      background: #c9a84c;
+      color: #1a1410 !important;
+      padding: 8px 18px;
+      border-radius: 6px;
+      font-weight: 600 !important;
+      font-size: 0.85rem !important;
+    }
+    .nav-phone:hover { background: #dbb95f !important; }
+    .nav-phone::after { display: none !important; }
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: #f0e3d0;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      background: linear-gradient(135deg, #1a1410 0%, #2a1f18 40%, #3d2b1e 70%, #1a1410 100%);
+      overflow: hidden;
+      padding-top: 72px;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -20%;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, rgba(201, 168, 76, 0.06) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -30%;
+      left: -10%;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(201, 168, 76, 0.04) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(201, 168, 76, 0.12);
+      color: #c9a84c;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 18px;
+      border-radius: 50px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+      border: 1px solid rgba(201, 168, 76, 0.2);
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 3.8rem;
+      font-weight: 700;
+      line-height: 1.12;
+      color: #f0e3d0;
+      margin-bottom: 20px;
+    }
+    .hero h1 .accent { display: block; font-style: italic; }
+    .hero p {
+      font-size: 1.1rem;
+      color: #b8a692;
+      max-width: 520px;
+      margin-bottom: 36px;
+      font-weight: 300;
+    }
+    .hero-buttons { display: flex; gap: 16px; flex-wrap: wrap; }
+    .hero-info {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .hero-info-item {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201, 168, 76, 0.12);
+      border-radius: 8px;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: #d0c4b2;
+    }
+    .hero-info-item i { color: #c9a84c; font-size: 1rem; }
+    .hero-visual {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(201, 168, 76, 0.1);
+      border-radius: 20px;
+      padding: 50px 40px;
+      text-align: center;
+      backdrop-filter: blur(4px);
+      width: 100%;
+      max-width: 420px;
+    }
+    .hero-card-icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 24px;
+      background: linear-gradient(135deg, rgba(201,168,76,0.15), rgba(201,168,76,0.05));
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      color: #c9a84c;
+    }
+    .hero-card h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.5rem;
+      color: #f0e3d0;
+      margin-bottom: 10px;
+    }
+    .hero-card p { color: #b8a692; font-size: 0.95rem; margin-bottom: 20px; }
+    .hero-card-phone {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #c9a84c;
+      letter-spacing: 0.5px;
+    }
+
+    /* ===== SERVICES ===== */
+    .services {
+      background: #1f1813;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .service-card {
+      background: #2a221c;
+      border: 1px solid rgba(201, 168, 76, 0.08);
+      border-radius: 16px;
+      padding: 40px 32px;
+      text-align: center;
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, #c9a84c, transparent);
+      transform: scaleX(0);
+      transition: transform 0.4s ease;
+    }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(201, 168, 76, 0.25);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+    }
+    .service-icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 20px;
+      background: rgba(201, 168, 76, 0.1);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      color: #c9a84c;
+      transition: all 0.3s ease;
+    }
+    .service-card:hover .service-icon {
+      background: #c9a84c;
+      color: #1a1410;
+    }
+    .service-card h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.4rem;
+      color: #f0e3d0;
+      margin-bottom: 10px;
+    }
+    .service-card p {
+      color: #b8a692;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    /* ===== ABOUT ===== */
+    .about {
+      background: #1a1410;
+    }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .about-visual {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .about-stat {
+      background: #2a221c;
+      border: 1px solid rgba(201, 168, 76, 0.08);
+      border-radius: 14px;
+      padding: 28px 20px;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    .about-stat:hover {
+      border-color: rgba(201, 168, 76, 0.25);
+      transform: translateY(-4px);
+    }
+    .about-stat .number {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #c9a84c;
+      display: block;
+    }
+    .about-stat .label {
+      font-size: 0.82rem;
+      color: #b8a692;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-top: 6px;
+    }
+    .about-content h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.4rem;
+      font-weight: 600;
+      color: #f0e3d0;
+      margin-bottom: 20px;
+    }
+    .about-content p {
+      color: #b8a692;
+      margin-bottom: 16px;
+      font-size: 0.98rem;
+    }
+    .about-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .about-feature {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.92rem;
+      color: #d0c4b2;
+    }
+    .about-feature i { color: #c9a84c; font-size: 0.85rem; }
+
+    /* ===== TESTIMONIALS ===== */
+    .testimonials {
+      background: #1f1813;
+    }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+    .testimonial-card {
+      background: #2a221c;
+      border: 1px solid rgba(201, 168, 76, 0.08);
+      border-radius: 14px;
+      padding: 32px;
+      position: relative;
+    }
+    .testimonial-card .quote {
+      color: #c9a84c;
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+      opacity: 0.5;
+    }
+    .testimonial-card p {
+      color: #c4b8a6;
+      font-size: 0.92rem;
+      font-style: italic;
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .testimonial-author .avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(201, 168, 76, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #c9a84c;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    .testimonial-author .name {
+      font-weight: 600;
+      color: #f0e3d0;
+      font-size: 0.9rem;
+    }
+    .testimonial-author .role {
+      font-size: 0.78rem;
+      color: #b8a692;
+    }
+    .testimonial-stars { color: #c9a84c; font-size: 0.85rem; margin-bottom: 10px; }
+
+    /* ===== CTA BANNER ===== */
+    .cta-banner {
+      background: linear-gradient(135deg, #2a1f18, #3d2b1e);
+      padding: 80px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(201,168,76,0.05), transparent);
+    }
+    .cta-banner h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 2.6rem;
+      color: #f0e3d0;
+      margin-bottom: 14px;
+      position: relative;
+    }
+    .cta-banner p {
+      color: #b8a692;
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+      position: relative;
+    }
+    .cta-banner .btn { position: relative; }
+
+    /* ===== CONTACT ===== */
+    .contact {
+      background: #1a1410;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+    }
+    .contact-info h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.8rem;
+      color: #f0e3d0;
+      margin-bottom: 16px;
+    }
+    .contact-info > p {
+      color: #b8a692;
+      margin-bottom: 32px;
+      font-size: 0.95rem;
+    }
+    .contact-detail {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+    .contact-detail i {
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      background: rgba(201, 168, 76, 0.1);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #c9a84c;
+      font-size: 1.1rem;
+    }
+    .contact-detail h4 {
+      font-size: 0.95rem;
+      color: #f0e3d0;
+      margin-bottom: 4px;
+    }
+    .contact-detail p {
+      font-size: 0.88rem;
+      color: #b8a692;
+    }
+    .contact-form {
+      background: #2a221c;
+      border: 1px solid rgba(201, 168, 76, 0.08);
+      border-radius: 16px;
+      padding: 40px;
+    }
+    .contact-form h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.4rem;
+      color: #f0e3d0;
+      margin-bottom: 24px;
+    }
+    .form-group {
+      margin-bottom: 18px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #c4b8a6;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      background: #1f1813;
+      border: 1px solid rgba(201, 168, 76, 0.12);
+      border-radius: 8px;
+      padding: 13px 16px;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.92rem;
+      color: #f0e3d0;
+      transition: border-color 0.3s ease;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: none;
+      border-color: #c9a84c;
+      box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.08);
+    }
+    .form-group textarea { resize: vertical; min-height: 110px; }
+    .form-group select option { background: #2a221c; color: #f0e3d0; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: #120e0b;
+      border-top: 1px solid rgba(201, 168, 76, 0.06);
+      padding: 50px 0 30px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 36px;
+    }
+    .footer-brand .nav-brand { font-size: 1.4rem; margin-bottom: 12px; display: flex; }
+    .footer-brand p {
+      color: #b8a692;
+      font-size: 0.88rem;
+      max-width: 300px;
+      line-height: 1.7;
+    }
+    .footer h4 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.1rem;
+      color: #f0e3d0;
+      margin-bottom: 16px;
+    }
+    .footer-links li { margin-bottom: 10px; }
+    .footer-links a {
+      color: #b8a692;
+      font-size: 0.88rem;
+      transition: color 0.3s ease;
+    }
+    .footer-links a:hover { color: #c9a84c; }
+    .footer-bottom {
+      border-top: 1px solid rgba(201, 168, 76, 0.06);
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-bottom p {
+      color: #8a7e6e;
+      font-size: 0.82rem;
+    }
+    .footer-socials { display: flex; gap: 12px; }
+    .footer-socials a {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background: rgba(201, 168, 76, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #b8a692;
+      transition: all 0.3s ease;
+    }
+    .footer-socials a:hover {
+      background: #c9a84c;
+      color: #1a1410;
+    }
+
+    /* ===== BACK TO TOP ===== */
+    .back-to-top {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: #c9a84c;
+      color: #1a1410;
+      border: none;
+      font-size: 1.2rem;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(20px);
+      transition: all 0.3s ease;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .back-to-top.show { opacity: 1; visibility: visible; transform: translateY(0); }
+    .back-to-top:hover { background: #dbb95f; transform: translateY(-3px); }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .hero h1 { font-size: 3rem; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      section { padding: 70px 0; }
+      .section-title { font-size: 2rem; }
+      .nav-links {
+        position: fixed;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: #1a1410;
+        flex-direction: column;
+        padding: 24px;
+        gap: 16px;
+        border-bottom: 1px solid rgba(201, 168, 76, 0.1);
+        transform: translateY(-110%);
+        transition: transform 0.35s ease;
+        z-index: 998;
+      }
+      .nav-links.open { transform: translateY(0); }
+      .nav-toggle { display: block; }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+      }
+      .hero h1 { font-size: 2.4rem; }
+      .hero h1 .accent { display: inline; }
+      .hero p { margin-left: auto; margin-right: auto; }
+      .hero-buttons { justify-content: center; }
+      .hero-info { flex-direction: column; align-items: center; }
+      .services-grid { grid-template-columns: 1fr; }
+      .about-grid { grid-template-columns: 1fr; }
+      .about-visual { order: -1; }
+      .about-content h2 { font-size: 1.8rem; }
+      .testimonial-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 1.8rem; }
+      .nav-brand { font-size: 1.2rem; }
+      .hero-card { padding: 30px 24px; }
+      .hero-card-phone { font-size: 1.1rem; }
+      .cta-banner h2 { font-size: 1.8rem; }
+      .contact-form { padding: 24px; }
+      .about-features { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-logo">Antrim Carpet</div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-brand">
+        <i class="fas fa-carpet"></i>
+        <div>
+          Antrim Carpet
+          <span>Flooring &amp; Design</span>
+        </div>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:+17057200191" class="nav-phone"><i class="fas fa-phone-alt"></i> 705-720-0191</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge"><i class="fas fa-star"></i> Barrie's Trusted Flooring Experts</span>
+          <h1>
+            Premium Flooring<br>
+            <span class="accent">Built to Last.</span>
+          </h1>
+          <p>
+            Antrim Carpet And Flooring brings decades of craftsmanship to every home in Barrie and Simcoe County.
+            From plush carpet to elegant hardwood — we transform your space with quality materials and expert
+            installation you can count on.
+          </p>
+          <div class="hero-info">
+            <div class="hero-info-item">
+              <i class="fas fa-check-circle"></i> Free Estimates
+            </div>
+            <div class="hero-info-item">
+              <i class="fas fa-truck"></i> Free Delivery
+            </div>
+            <div class="hero-info-item">
+              <i class="fas fa-shield-alt"></i> Licensed &amp; Insured
+            </div>
+          </div>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary"><i class="fas fa-calendar-alt"></i> Get a Free Quote</a>
+            <a href="#services" class="btn btn-outline"><i class="fas fa-chevron-down"></i> Our Services</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-icon">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <h3>Call Us Today</h3>
+            <p>Speak directly with our flooring specialists for a personalized quote and expert advice.</p>
+            <a href="tel:+17057200191" class="hero-card-phone">705-720-0191</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title">Our <span class="accent">Flooring</span> Services</h2>
+      <p class="section-subtitle">
+        <i class="fas fa-hammer"></i>
+        We offer a full range of flooring solutions for residential and commercial spaces across Barrie.
+      </p>
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-couch"></i></div>
+          <h3>Carpet</h3>
+          <p>Luxurious carpets in every fibre and colour — plush berber, textured frieze, and stain-resistant
+          nylon. Soft underfoot, designed to last through years of family living.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-tree"></i></div>
+          <h3>Hardwood</h3>
+          <p>Solid and engineered hardwood that brings timeless warmth to any room. Choose from oak, maple,
+          hickory, walnut, and exotic species with custom stains and finishes.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+          <h3>Laminate</h3>
+          <p>Durable, scratch-resistant laminate that mimics the look of real wood or stone at an accessible
+          price. Perfect for high-traffic areas, kitchens, and basements.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-th-large"></i></div>
+          <h3>Tile</h3>
+          <p>Porcelain, ceramic, and natural stone tile for bathrooms, kitchens, entryways, and more.
+          Extensive selection of sizes, patterns, and textures to suit any design vision.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-wind"></i></div>
+          <h3>Vinyl</h3>
+          <p>Luxury vinyl plank and sheet vinyl — waterproof, comfortable, and incredibly resilient.
+          Ideal for bathrooms, laundry rooms, and basements where moisture resistance matters.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-rug"></i></div>
+          <h3>Area Rugs</h3>
+          <p>Hand-picked area rugs to anchor your space with colour and texture. Custom sizes available,
+          from casual wool to elegant silk — the perfect finishing touch for any room.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-stat">
+            <span class="number">30+</span>
+            <span class="label">Years Experience</span>
+          </div>
+          <div class="about-stat">
+            <span class="number">1,200+</span>
+            <span class="label">Homes Transformed</span>
+          </div>
+          <div class="about-stat">
+            <span class="number">100%</span>
+            <span class="label">Satisfaction Rating</span>
+          </div>
+          <div class="about-stat">
+            <span class="number">5★</span>
+            <span class="label">Google Reviews</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <h2>Why Choose <span class="accent">Antrim Carpet</span>?</h2>
+          <p>
+            Antrim Carpet And Flooring has been a trusted name in Barrie and the surrounding Simcoe County
+            region for over three decades. We believe your home deserves the finest materials paired with
+            uncompromising workmanship — and that every project should be a true collaboration.
+          </p>
+          <p>
+            From the initial consultation through to the final walk-through, our team works closely with
+            you to understand your style, budget, and lifestyle needs. We source premium products from
+            Canada's top suppliers and stand behind every installation with our satisfaction guarantee.
+          </p>
+          <div class="about-features">
+            <div class="about-feature"><i class="fas fa-check-circle"></i> Family-Owned &amp; Operated</div>
+            <div class="about-feature"><i class="fas fa-check-circle"></i> Certified Installers</div>
+            <div class="about-feature"><i class="fas fa-check-circle"></i> Free In-Home Estimates</div>
+            <div class="about-feature"><i class="fas fa-check-circle"></i> Lifetime Workmanship Warranty</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <h2 class="section-title">What Our <span class="accent">Clients</span> Say</h2>
+      <p class="section-subtitle">
+        <i class="fas fa-comment-dots"></i>
+        Real feedback from homeowners and businesses across Barrie who trusted us with their floors.
+      </p>
+      <div class="testimonial-grid">
+
+        <div class="testimonial-card">
+          <div class="quote"><i class="fas fa-quote-left"></i></div>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"Antrim Carpet transformed our entire main floor with gorgeous engineered hardwood. The team was
+          punctual, respectful of our home, and the quality of the installation is flawless. Highly recommend
+          to anyone in Barrie looking for professional flooring work."</p>
+          <div class="testimonial-author">
+            <div class="avatar">SK</div>
+            <div>
+              <div class="name">Sarah K.</div>
+              <div class="role">Barrie, ON</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote"><i class="fas fa-quote-left"></i></div>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"We had luxury vinyl plank installed in our basement and it looks incredible. It's completely
+          waterproof which gives us peace of mind. The team helped us pick the perfect colour and the price
+          was very competitive. We'll definitely be calling them for our next project."</p>
+          <div class="testimonial-author">
+            <div class="avatar">MJ</div>
+            <div>
+              <div class="name">Mike J.</div>
+              <div class="role">Oro-Medonte, ON</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote"><i class="fas fa-quote-left"></i></div>
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"From the consultation to the final install, everything was seamless. We chose plush carpet for
+          our bedrooms and it is so comfortable. The team even moved all our furniture and put everything back
+          in place. True professionals who genuinely care about their work."</p>
+          <div class="testimonial-author">
+            <div class="avatar">PL</div>
+            <div>
+              <div class="name">Patricia L.</div>
+              <div class="role">Innisfil, ON</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Ready to Transform Your Space?</h2>
+      <p>Schedule your free in-home consultation and estimate today. <br>No obligation — just expert advice and honest pricing.</p>
+      <a href="tel:+17057200191" class="btn btn-primary"><i class="fas fa-phone-alt"></i> Call 705-720-0191</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get in <span class="accent">Touch</span></h2>
+      <p class="section-subtitle">
+        <i class="fas fa-envelope"></i>
+        Have a question or ready to get started? Reach out — we'd love to hear from you.
+      </p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Let's Talk Flooring</h3>
+          <p>Whether you need a single room re-carpeted or a full-home renovation, our team is here to help.
+          We serve Barrie, Orillia, Midland, Collingwood, and all of Simcoe County.</p>
+
+          <div class="contact-detail">
+            <i class="fas fa-phone-alt"></i>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:+17057200191">705-720-0191</a></p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:info@antrimcarpet.ca">info@antrimcarpet.ca</a></p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Service Area</h4>
+              <p>Barrie, ON &amp; Simcoe County</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h4>Business Hours</h4>
+              <p>Mon – Fri: 8:00 AM – 6:00 PM &nbsp;|&nbsp; Sat: 9:00 AM – 4:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h4>Request a Free Quote</h4>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="705-xxx-xxxx" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option value="">Select a service...</option>
+              <option value="carpet">Carpet</option>
+              <option value="hardwood">Hardwood</option>
+              <option value="laminate">Laminate</option>
+              <option value="tile">Tile</option>
+              <option value="vinyl">Vinyl</option>
+              <option value="area-rugs">Area Rugs</option>
+              <option value="other">Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea id="message" name="message" placeholder="Tell us about your project — room size, preferred materials, timeline, etc."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;"><i class="fas fa-paper-plane"></i> Send Request</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-brand">
+            <i class="fas fa-carpet"></i>
+            <div>
+              Antrim Carpet
+              <span>Flooring &amp; Design</span>
+            </div>
+          </a>
+          <p>Serving Barrie and Simcoe County with premium flooring installations since 1992. Quality materials,
+          expert craftsmanship, and a satisfaction guarantee on every project.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Carpet</a></li>
+            <li><a href="#services">Hardwood</a></li>
+            <li><a href="#services">Laminate</a></li>
+            <li><a href="#services">Tile &amp; Vinyl</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+17057200191">705-720-0191</a></li>
+            <li><a href="mailto:info@antrimcarpet.ca">info@antrimcarpet.ca</a></li>
+            <li><a href="#">Barrie, ON</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Antrim Carpet And Flooring. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Google"><i class="fab fa-google"></i></a>
+          <a href="#" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- JAVASCRIPT -->
+  <script>
+    (function() {
+      "use strict";
+
+      /* Preloader */
+      window.addEventListener('load', function() {
+        document.getElementById('preloader').classList.add('loaded');
+      });
+
+      /* Nav toggle */
+      var toggle = document.getElementById('navToggle');
+      var navLinks = document.getElementById('navLinks');
+      toggle.addEventListener('click', function() {
+        navLinks.classList.toggle('open');
+        toggle.querySelector('i').classList.toggle('fa-bars');
+        toggle.querySelector('i').classList.toggle('fa-times');
+      });
+
+      /* Close nav on link click (mobile) */
+      navLinks.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', function() {
+          navLinks.classList.remove('open');
+          toggle.querySelector('i').classList.add('fa-bars');
+          toggle.querySelector('i').classList.remove('fa-times');
+        });
+      });
+
+      /* Back to top button */
+      var backBtn = document.getElementById('backToTop');
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 400) {
+          backBtn.classList.add('show');
+        } else {
+          backBtn.classList.remove('show');
+        }
+      });
+      backBtn.addEventListener('click', function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      /* Navbar shadow on scroll */
+      var navbar = document.getElementById('navbar');
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 50) {
+          navbar.style.background = 'rgba(26, 20, 16, 0.97)';
+        } else {
+          navbar.style.background = 'rgba(26, 20, 16, 0.92)';
+        }
+      });
+
+      /* Contact form handler */
+      var form = document.getElementById('contactForm');
+      form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        var btn = form.querySelector('button[type="submit"]');
+        var orig = btn.innerHTML;
+        btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+        btn.disabled = true;
+        /* Simulate send — in production, replace with AJAX to a backend */
+        setTimeout(function() {
+          btn.innerHTML = '<i class="fas fa-check-circle"></i> Thanks! We\'ll be in touch.';
+          btn.style.background = '#2d7a3a';
+          setTimeout(function() {
+            btn.innerHTML = orig;
+            btn.style.background = '';
+            btn.disabled = false;
+            form.reset();
+          }, 3000);
+        }, 1500);
+      });
+
+      /* Smooth scroll for anchor links (fallback if CSS scroll-behavior not supported) */
+      document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+        anchor.addEventListener('click', function(e) {
+          var target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            e.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+    })();
+  </script>
+
+</body>
+</html>
